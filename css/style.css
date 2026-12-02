@@ -2435,3 +2435,15 @@ footer {
     font-size: 1.8rem;
   }
 }
+
+/* Mobile hardening (Cafe-T demo) */
+html,body{max-width:100%;overflow-x:hidden}
+img,video,iframe{max-width:100%;height:auto}
+@media (max-width:767px){
+  .htitle{font-size:2rem;line-height:1.2}
+  .stitle{font-size:1.6rem}
+  section{padding-left:0;padding-right:0}
+  .hstat{min-width:0}
+  .topbar .d-flex{flex-wrap:wrap;justify-content:center;text-align:center;gap:6px}
+  .btn-red,.btn-play{max-width:100%}
+}
